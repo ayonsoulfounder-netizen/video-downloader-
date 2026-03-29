@@ -1,0 +1,36 @@
+📌 Cara Mengubah Nama & Title
+
+1. Ubah Nama (Logo)
+Lokasi: Line/barisan 379–380
+
+Sebelum:
+<span class="logo-name">Nexa</span>
+<span class="logo-badge">Dev</span>
+
+Sesudah:
+<span class="logo-name">Nama</span>
+<span class="logo-badge">Sebutan</span>
+
+2. Ubah Title Website
+Lokasi: Line/barisan 6
+
+Sebelum:
+<title>Nexa Downloader</title>
+
+Sesudah:
+<title>nama</title>
+
+✅ Hasil:
+Nama logo berubah menjadi "nama "
+Title website juga berubah menjadi "nama website mu"
+
+
+📌 HOSTING GRATIS SUPPORT index.html
+
+🌐 POPULER & PALING SERING DIPAKAI:
+- GitHub 
+- infinityfree.com
+- vercel.com
+- netlify.com
+- render.com
+- koyeb.com
